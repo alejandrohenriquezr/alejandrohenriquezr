@@ -22,6 +22,16 @@ Industrial Civil Engineer with a specialization in Computing (Universidad de La 
 | [Combustibles y presupuesto de los hogares](https://github.com/alejandrohenriquezr/combustibles) | Análisis de gasto de hogares con IX EPF y comparación internacional; inferencia y controles de reproducibilidad. / Household expenditure analysis using IX EPF and international comparisons; inference and reproducibility checks. | [Explorar / Explore](https://alejandrohenriquezr.github.io/combustibles/) |
 | [Visor Censo 2024](https://github.com/alejandrohenriquezr/visualizador_mapas_censo) | Estadística espacial, consultas en lenguaje natural con reglas deterministas, trazabilidad y resultados agregados. / Spatial statistics, natural-language queries with deterministic rules, traceability and aggregated results. | [Instalación local / Local setup](https://github.com/alejandrohenriquezr/visualizador_mapas_censo/blob/main/docs/00_INSTALACION.md) |
 
+## Evidencia metodológica y técnica · Methodological and technical evidence
+
+| Proyecto / Project | Documentación y resultados / Documentation and results | Reproducibilidad / Reproducibility |
+| --- | --- | --- |
+| **Econometría · Curva de Phillips** | [Metodología y tablas](https://github.com/alejandrohenriquezr/curva_phillips/tree/main/documentos/econometria) · [Informe HTML](https://github.com/alejandrohenriquezr/curva_phillips/blob/main/documentos/econometria/informe.html). Modelos exploratorios sobre series reales de inflación y desempleo; diagnóstico, estabilidad y evaluación temporal. / Exploratory models using actual time series, diagnostics, stability and temporal evaluation. | [Pruebas / Tests](https://github.com/alejandrohenriquezr/curva_phillips/actions/runs/51600668924) |
+| **Auditoría estadística · IPC y CBA** | [Metodología](https://github.com/alejandrohenriquezr/IPC_Y_CBA_Chile/blob/main/docs/AUDITORIA.md) · [Informe HTML, JSON y CSV](https://github.com/alejandrohenriquezr/IPC_Y_CBA_Chile/tree/main/site/auditoria). Controles de integridad, consistencia y trazabilidad, con bloqueo de publicación ante fallas críticas. / Integrity, consistency and traceability checks with publication blocked on critical failures. | [Validación / Validation](https://github.com/alejandrohenriquezr/IPC_Y_CBA_Chile/actions/runs/51601625012) |
+| **Análisis espacial · Visor Censo 2024** | [Metodología y código](https://github.com/alejandrohenriquezr/visualizador_mapas_censo/tree/main/analisis_espacial) · [Informe HTML](https://github.com/alejandrohenriquezr/visualizador_mapas_censo/blob/main/analisis_espacial/resultados/informe.html). Moran global, LISA y permutaciones con datos sintéticos claramente identificados. / Global Moran's I, LISA and permutation tests using explicitly labelled synthetic data. | [Pruebas / Tests](https://github.com/alejandrohenriquezr/visualizador_mapas_censo/actions/runs/51602541230) |
+
+Los informes HTML son reproducibles a partir del código y los insumos de cada repositorio; se pueden descargar desde GitHub. / The HTML reports can be downloaded from GitHub and regenerated using each repository's documented code and inputs.
+
 ## Competencias aplicadas · Applied competencies
 
 - **Análisis económico y estadístico / Economic and statistical analysis:** series temporales, precios, gasto de hogares y comparaciones internacionales.
