@@ -21,11 +21,14 @@ Industrial Civil Engineer with a specialization in Computing (Universidad de La 
 | [IPC y Canasta Básica de Alimentos en Chile](https://github.com/alejandrohenriquezr/IPC_Y_CBA_Chile) | Seguimiento de precios y canasta alimentaria; distinción entre cifras oficiales y estimaciones. / Price monitoring and food basket; distinction between official figures and estimates. | [Explorar / Explore](https://alejandrohenriquezr.github.io/IPC_Y_CBA_Chile/) |
 | [Combustibles y presupuesto de los hogares](https://github.com/alejandrohenriquezr/combustibles) | Análisis de gasto de hogares con IX EPF y comparación internacional; inferencia y controles de reproducibilidad. / Household expenditure analysis using IX EPF and international comparisons; inference and reproducibility checks. | [Explorar / Explore](https://alejandrohenriquezr.github.io/combustibles/) |
 
+| [Visor Censo 2024](https://github.com/alejandrohenriquezr/visualizador_mapas_censo) | Estadística espacial, consultas en lenguaje natural con reglas deterministas, trazabilidad y resultados agregados. / Spatial statistics, natural-language queries with deterministic rules, traceability and aggregated results. | [Instalación local / Local setup](https://github.com/alejandrohenriquezr/visualizador_mapas_censo/blob/main/docs/00_INSTALACION.md) |
+
 ## Competencias aplicadas · Applied competencies
 
 - **Análisis económico y estadístico / Economic and statistical analysis:** series temporales, precios, gasto de hogares y comparaciones internacionales.
 - **Gobernanza, calidad y auditoría de datos / Data governance, quality and auditing:** identificación de fuentes, controles de consistencia, validación y trazabilidad de resultados.
 - **Automatización y reproducibilidad / Automation and reproducibility:** Python, R, flujos documentados, pruebas y actualización automatizada mediante GitHub Actions.
+- **Análisis espacial e ingeniería de datos / Spatial analysis and data engineering:** consultas analíticas sobre Parquet con DuckDB, cartografía temática, arquitectura Docker y uso de modelos de lenguaje como apoyo a la interpretación estadística.
 
 Los repositorios corresponden a mi portafolio profesional. No constituyen publicaciones oficiales del INE; las fuentes y limitaciones se detallan en cada proyecto.
 
